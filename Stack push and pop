@@ -1,0 +1,22 @@
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        Stack<Integer>st=new Stack<>();
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            st.push(sc.nextInt());
+        }
+        System.out.println("peek ele:"+st.peek());
+        int delete=st.pop();
+        System.out.println("\npopped data:"+delete);
+        System.out.println("\npeek after pop:"+st.peek());
+        System.out.println(st);
+        while(!st.isEmpty()){
+            int del=st.pop();
+            System.out.println("popped data:"+del);
+        }
+        System.out,println(st.size());
+        System.out.println(st.isEmpty());
+    }
+}
